@@ -126,7 +126,7 @@ API resources development can be boosted significantly by using:
 
 * [Postman](https://www.getpostman.com/)
 
-*Import* `docs/Prizy_API_Postman_collection.json` *to your Postman development environment to use the existing API requests as boilerplate!*
+Import the Prizy API Postman collection to your Postman development environment to use the existing API requests as boilerplate. Check the [repository](https://github.com/Larissa-Developers/prizy_backend) for details.
 
 ## To-do list
 
