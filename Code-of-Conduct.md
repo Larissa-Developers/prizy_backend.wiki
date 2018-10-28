@@ -1,5 +1,7 @@
 Because programmers can be annoying sometimes!
 
+Dimitris Gravanis - dimgrav@gmail.com
+
 ## Motto
 
 Have fun coding, or don't code at all!
@@ -42,6 +44,4 @@ Say goodbye to that awesome pull request of yours.
 
 This Code of Conduct is currently in version 0.1a.
 
-Created by [Dimitris Gravanis](https://github.com/dimgrav).
-
-homepage: https://dimgrav.blogspot.com/
+Author homepage: https://dimgrav.blogspot.com/
