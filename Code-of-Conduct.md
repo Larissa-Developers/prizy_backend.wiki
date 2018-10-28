@@ -1,6 +1,4 @@
-# Code of Conduct
-
-Because programmers can be annoying sometimes
+Because programmers can be annoying sometimes!
 
 ## Motto
 
