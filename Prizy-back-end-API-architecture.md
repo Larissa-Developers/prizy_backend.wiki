@@ -1,5 +1,3 @@
-# Prizy back-end API architecture
-
 Design, API resources and overall functionality draft.
 
 Dimitris Gravanis - <dimgrav@gmail.com>
