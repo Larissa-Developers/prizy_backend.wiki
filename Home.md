@@ -62,6 +62,12 @@ User registration:
 {domain}/api/accounts/register (POST)
 ```
 
+User login:
+
+```
+{domain}/api/accounts/login (POST)
+```
+
 User password setup:
 
 ```
