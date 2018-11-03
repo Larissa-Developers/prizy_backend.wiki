@@ -25,7 +25,7 @@ As such, the API must implement the following:
 
 ## API Design
 
-In a (really abstract) nutshell:
+In a nutshell:
 
 ```
 api
