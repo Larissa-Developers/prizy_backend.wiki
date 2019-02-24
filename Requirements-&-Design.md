@@ -102,6 +102,8 @@ Perform event prize draw:
 {domain}/api/events/<event_id>/draws/<draw_id>/perform (POST)
 ```
 
+## Useful stuff
+
 You can find valuable information on the Prizy API design principles here:
 
 * [RESTful Design Principles](https://restfulapi.net/)
